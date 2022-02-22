@@ -17,4 +17,4 @@
 - This resulted in an effective decrease in the number of genes being analyzed from 56k to about 10k
 
 **Interpretation:**
-- My analysis is included on the file here: [https://github.com/bcb420-2022/Daniel_Heydari/blob/main/BCB420A1_DHeydari.html Report]
+- My analysis is included on the file here: [Report](https://github.com/bcb420-2022/Daniel_Heydari/blob/main/BCB420A1_DHeydari.html)
