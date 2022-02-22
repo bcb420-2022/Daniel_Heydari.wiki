@@ -16,8 +16,5 @@
 - After accessing the expression data and summarized gene counts, I filtered out the genes that only appear only once or less, and adjusted the count-per-million to reflect the studies sample size, 10
 - This resulted in an effective decrease in the number of genes being analyzed from 56k to about 10k
 
-**Normalization:**
-- 
-
 **Interpretation:**
-- 
+- My analysis is included on the file here: [https://github.com/bcb420-2022/Daniel_Heydari/blob/main/BCB420A1_DHeydari.html Report]
