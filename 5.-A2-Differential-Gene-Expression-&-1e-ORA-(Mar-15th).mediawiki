@@ -1,7 +1,7 @@
 == Objectives ==
 
-1. Differential Expression Analysis
-2. ORA
+Differential Expression Analysis
+ORA
 
 == Procedure == 
 
